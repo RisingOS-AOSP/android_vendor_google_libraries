@@ -1,0 +1,21 @@
+//
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_library {
+    name: "hierarchysnapshotter",
+    srcs: [
+        "src/**/*.java",
+        "src/**/*.kt",
+    ],
+    static_libs: [
+        "androidx.coordinatorlayout_coordinatorlayout",
+        "androidx.core_core",
+        "androidx.fragment_fragment",
+        "androidx.recyclerview_recyclerview",
+        "guava",
+        "kotlinx_coroutines",
+        "kotlinx_coroutines_android",
+    ],
+    manifest: "AndroidManifest.xml",
+}
